@@ -1,0 +1,392 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portofolio Rudangta Adillina Barus</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">Rudangta<span>.</span></a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Buka menu" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#skills">Keahlian</a></li>
+                <li><a href="#projects">Proyek</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- BERANDA -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+                <p class="greeting">HALO, SELAMAT DATANG 👋</p>
+
+                <h1>
+                    Halo, Saya <span>Rudangta Adillina Barus</span>
+                </h1>
+
+                <h2>Mahasiswa Informatika</h2>
+
+                <p class="hero-description">
+                    Saya tertarik mempelajari dunia teknologi,
+                    pemrograman, dan pengembangan aplikasi.
+                    Saya terus belajar untuk mengembangkan
+                    kemampuan serta menciptakan solusi digital
+                    yang bermanfaat.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn-primary">
+                        Lihat Proyek
+                    </a>
+
+                    <a href="#contact" class="btn-outline">
+                        Hubungi Saya
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="profile-circle">
+                    <span>💻</span>
+                </div>
+
+                <div class="floating-card">
+                    🚀 Future Developer
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- TENTANG SAYA -->
+        <section class="about section" id="about">
+
+            <div class="section-heading">
+                <p>TENTANG SAYA</p>
+                <h2>Mengenal Saya Lebih Dekat</h2>
+            </div>
+
+            <div class="about-card">
+                <h3>Mahasiswa Informatika</h3>
+
+                <p>
+                    Perkenalkan, saya Rudangta Adillina Barus,
+                    mahasiswa Informatika yang memiliki ketertarikan
+                    pada bidang teknologi informasi.
+
+                    Saya sedang mempelajari berbagai teknologi
+                    seperti pemrograman website, pengembangan
+                    aplikasi mobile, pengelolaan database,
+                    dan pengolahan data.
+
+                    Melalui kegiatan perkuliahan dan berbagai
+                    proyek latihan, saya ingin terus meningkatkan
+                    kemampuan serta memperoleh pengalaman
+                    dalam bidang teknologi.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- KEAHLIAN -->
+        <section class="skills section" id="skills">
+
+            <div class="section-heading">
+                <p>KEMAMPUAN</p>
+                <h2>Teknologi yang Saya Pelajari</h2>
+
+                <span>
+                    Beberapa teknologi yang sedang saya pelajari
+                    dan kembangkan.
+                </span>
+            </div>
+
+            <div class="skill-grid">
+
+                <div class="skill-card">
+                    <span>🌐</span>
+                    <h3>HTML</h3>
+                    <p>Membuat struktur halaman website.</p>
+                </div>
+
+                <div class="skill-card">
+                    <span>🎨</span>
+                    <h3>CSS</h3>
+                    <p>Mengatur tampilan dan tata letak website.</p>
+                </div>
+
+                <div class="skill-card">
+                    <span>⚙️</span>
+                    <h3>JavaScript</h3>
+                    <p>Membuat fitur website interaktif.</p>
+                </div>
+
+                <div class="skill-card">
+                    <span>🐍</span>
+                    <h3>Python</h3>
+                    <p>Mempelajari dasar pemrograman dan pengolahan data.</p>
+                </div>
+
+                <div class="skill-card">
+                    <span>📱</span>
+                    <h3>Flutter</h3>
+                    <p>Mempelajari pengembangan aplikasi mobile.</p>
+                </div>
+
+                <div class="skill-card">
+                    <span>🗄️</span>
+                    <h3>Database</h3>
+                    <p>Mempelajari pengelolaan dan penyimpanan data.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROYEK -->
+        <section class="projects section" id="projects">
+
+            <div class="section-heading">
+                <p>PORTOFOLIO</p>
+                <h2>Proyek yang Saya Kerjakan</h2>
+
+                <span>
+                    Beberapa proyek latihan dan pengembangan
+                    selama mempelajari teknologi.
+                </span>
+            </div>
+
+            <!-- FILTER PROYEK -->
+            <div class="filter-buttons">
+
+                <button class="filter-btn active" data-filter="all">
+                    Semua
+                </button>
+
+                <button class="filter-btn" data-filter="web">
+                    Website
+                </button>
+
+                <button class="filter-btn" data-filter="mobile">
+                    Mobile
+                </button>
+
+                <button class="filter-btn" data-filter="system">
+                    Sistem
+                </button>
+
+            </div>
+
+
+            <div class="project-grid">
+
+                <!-- PROYEK 1 -->
+                <div class="project-card" data-category="web">
+
+                    <div class="project-image green">
+                        🌿
+                    </div>
+
+                    <div class="project-info">
+
+                        <span class="project-category">Website</span>
+
+                        <h3>Student Task Management</h3>
+
+                        <p>
+                            Website untuk membantu mahasiswa
+                            mengelola tugas, deadline, dan
+                            progres penyelesaian tugas.
+                        </p>
+
+                        <span class="project-tech">
+                            HTML • CSS • JavaScript
+                        </span>
+
+                        <button class="detail-btn"
+                            data-title="Student Task Management"
+                            data-description="Proyek website pengelolaan tugas mahasiswa. Fitur yang dipelajari meliputi penambahan tugas, pengeditan, penghapusan, pencarian, dan penandaan status penyelesaian tugas.">
+
+                            Lihat Detail →
+                        </button>
+
+                    </div>
+                </div>
+
+
+                <!-- PROYEK 2 -->
+                <div class="project-card" data-category="mobile">
+
+                    <div class="project-image yellow">
+                        📱
+                    </div>
+
+                    <div class="project-info">
+
+                        <span class="project-category">Mobile</span>
+
+                        <h3>Aplikasi Kegiatan Mahasiswa</h3>
+
+                        <p>
+                            Aplikasi latihan untuk membantu
+                            mahasiswa mengatur kegiatan
+                            dan tugas perkuliahan.
+                        </p>
+
+                        <span class="project-tech">
+                            Flutter • Dart
+                        </span>
+
+                        <button class="detail-btn"
+                            data-title="Aplikasi Kegiatan Mahasiswa"
+                            data-description="Proyek latihan pengembangan aplikasi menggunakan Flutter. Fitur yang dipelajari meliputi navigasi halaman, dropdown semester, daftar tugas, dan pengelolaan aktivitas mahasiswa.">
+
+                            Lihat Detail →
+                        </button>
+
+                    </div>
+                </div>
+
+
+                <!-- PROYEK 3 -->
+                <div class="project-card" data-category="system">
+
+                    <div class="project-image brown">
+                        🗂️
+                    </div>
+
+                    <div class="project-info">
+
+                        <span class="project-category">Sistem</span>
+
+                        <h3>Sistem Informasi Data</h3>
+
+                        <p>
+                            Aplikasi latihan untuk mengelola
+                            data dengan fitur tambah, tampil,
+                            edit, dan hapus data.
+                        </p>
+
+                        <span class="project-tech">
+                            PHP • Laravel • Database
+                        </span>
+
+                        <button class="detail-btn"
+                            data-title="Sistem Informasi Data"
+                            data-description="Proyek latihan pengelolaan data menggunakan konsep CRUD (Create, Read, Update, Delete) dengan Laravel dan database.">
+
+                            Lihat Detail →
+                        </button>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- KONTAK -->
+        <section class="contact section" id="contact">
+
+            <div class="section-heading">
+                <p>KONTAK</p>
+                <h2>Mari Terhubung</h2>
+
+                <span>
+                    Terbuka untuk belajar, berdiskusi,
+                    dan berkolaborasi.
+                </span>
+            </div>
+
+            <div class="contact-card">
+
+                <div class="contact-item">
+                    <span>📧</span>
+
+                    <div>
+                        <p>Email</p>
+
+                        <a href="mailto:rudangtabarus@gmail.com">
+                            rudangtabarus@gmail.com
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <span>💻</span>
+
+                    <div>
+                        <p>GitHub</p>
+
+                        <a href="https://github.com/Rudangtaadillilnabarus"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            Kunjungi GitHub Saya
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            © <span id="year"></span>
+            Rudangta Adillina Barus.
+            Dibuat dengan semangat belajar.
+        </p>
+    </footer>
+
+
+    <!-- MODAL DETAIL PROYEK -->
+    <div class="modal" id="projectModal">
+
+        <div class="modal-content">
+
+            <button class="close-modal" id="closeModal"
+                aria-label="Tutup detail">
+                ×
+            </button>
+
+            <p class="modal-label">DETAIL PROYEK</p>
+
+            <h2 id="modalTitle"></h2>
+
+            <p id="modalDescription"></p>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
